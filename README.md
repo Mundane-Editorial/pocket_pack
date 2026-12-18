@@ -1,6 +1,10 @@
 # Pocket Pack · Sort & Fit
 
-An offline, portrait Android puzzle about fitting everyday objects into small spaces. Working title only. The Flutter app is still the starter project.
+An offline, portrait Android puzzle about fitting everyday objects into small spaces. Working title only. The default entry point is still the starter project.
+
+## P1 interactive prototype
+
+Run `flutter run -t lib/prototype.dart` after setup. See the [screen map and test guide](docs/P1_PROTOTYPE.md) for the in-memory demo. Run `flutter test test/prototype_test.dart` to check the interaction flow.
 
 ## P0 planning baseline
 
@@ -27,4 +31,4 @@ flutter devices
 flutter run
 ```
 
-These commands target the current scaffold. The documents describe planned behavior. No game features have passed acceptance yet.
+The default run command targets the scaffold. Production features remain planned.
