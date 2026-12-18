@@ -42,6 +42,11 @@ class _Screen extends ConsumerWidget {
             ),
           ),
         ),
-        data: (data) => game ? GameScreen(data.level) : HomeScreen(data),
+        data: (data) => game
+            ? GameScreen(
+                data.level,
+                ref.watch(libraryProvider).requireValue.saves,
+              )
+            : HomeScreen(data),
       );
 }

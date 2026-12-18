@@ -18,6 +18,9 @@ final _migrations = <Future<void> Function(Database)>[
  level_id TEXT NOT NULL, stars INTEGER NOT NULL DEFAULT 0 CHECK(stars BETWEEN 0 AND 3),
  attempts INTEGER NOT NULL DEFAULT 0, best_time_ms INTEGER, status TEXT NOT NULL,
  PRIMARY KEY(player_id,level_id))'''),
+  (db) => db.execute(
+    "CREATE TABLE active_session(level_id TEXT PRIMARY KEY, snapshot TEXT NOT NULL)",
+  ),
 ];
 
 Future<Database> openPocketDatabase(

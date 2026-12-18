@@ -1,6 +1,12 @@
 # Pocket Pack · Sort & Fit
 
-An offline, portrait Android puzzle about fitting everyday objects into small spaces. Working title only. The default app opens the P2 foundation. Use **Open suitcase** to inspect the 6×6 Flame board. Interactive placement is planned for P3.
+An offline, portrait Android puzzle about fitting everyday objects into small spaces. Working title only. The default app opens **Weekend Getaway**, a playable 6×6 suitcase. Choose **Open suitcase** to start or resume.
+
+## P3 · How to play
+
+Fit all six items around the two blocked spaces. Drag from the tray with the preview above your finger, or select a piece and tap its top-left anchor. Rotate changes the selected shape. The bottle must stay upright. Select a packed piece to move it. Undo is free, and restart requires confirmation.
+
+Tap Hint and then a highlighted cell for a verified placement. Try for three stars in six moves without hints. There is no timer limit. Progress saves locally, including on pause. The single teaching level uses temporary icons and an in-code object set pending P4 content loading.
 
 ## P1 interactive prototype
 

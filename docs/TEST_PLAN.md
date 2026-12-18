@@ -24,3 +24,9 @@ Start with the [paper protocol](PLAYTEST.md). For Android, test a low-memory sma
 ### P2 result · 18 December 2026
 
 Passed on CPH2381, Android 14, ARM64 debug build with Flutter 3.50.3 and JDK 17. Verified the 100-coin home screen, navigation to the rendered 6×6 board, both upper-right blocked cells, return navigation, and the muted setting across a cold restart. Restored sound afterward. The device build used `flutter build apk --debug --target-platform android-arm64 --no-pub`.
+
+## P3 result · 18 December 2026
+
+On CPH2381 with Android 14, upgraded the P2 installation in place. Dragged the bottle to the first column, restarted the process and confirmed the placement and move count persisted. Completed all six objects in six moves without hints, including a twice-rotated shirt whose empty corner overlaps the camera. Verified three stars and replayed to a clean board. This test recorded a local best score.
+
+Automated coverage includes bounds, collision, self-overlap, blocked spaces, symmetry, restricted orientations, zones, compartments, undo history, corrupt snapshots, hint completion, SQLite persistence, invalid and valid drag, pause, restart and the six-move replay.

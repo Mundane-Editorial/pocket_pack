@@ -1,3 +1,5 @@
+import 'package:pocket_pack/game/engine/session.dart';
+
 import 'dart:io';
 
 import 'package:flutter/services.dart';
@@ -19,6 +21,18 @@ void main() {
     final level = await library.firstLevel();
     expect((level.rows, level.columns), (6, 6));
     expect(level.blocked, {(0, 5), (1, 5)});
+    final game = Session(level);
+    for (final _ in weekend) {
+      game.place(game.hint()!);
+    }
+    await library.saves.write(game);
+    final restored = Session.restore(
+      level,
+      (await library.saves.load(level.id))!,
+    );
+    expect(restored.board, game.board);
+    expect((await db.query("level_progress")).single["stars"], 1);
+    expect(await library.coins(), 100);
     await expectLater(
       db.insert('level_progress', {
         'player_id': 2,

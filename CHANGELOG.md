@@ -14,3 +14,8 @@
 
 - Replaced the counter app with a Riverpod and GoRouter shell, persisted sound preference, offline profile and Flame suitcase preview.
 - Added versioned SQLite setup, board asset parsing, service interfaces, migration and navigation tests, and Android CI pinned to Flutter 3.50.3.
+
+### P3 · Playable Weekend Getaway
+
+- Added a six-piece suitcase with touch and tap controls, placement previews, rotation, repositioning, undo, restart, pause, hints and scoring.
+- Added SQLite session recovery and best results, plus engine, database and interaction tests.
