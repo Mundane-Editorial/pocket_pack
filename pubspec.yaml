@@ -1,5 +1,5 @@
 name: pocket_pack
-description: "A new Flutter project."
+description: "Pocket Pack offline packing puzzle."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -35,6 +35,17 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  flame: ^1.38.2
+  flame_audio: ^2.12.2
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.2.1
+  sqflite: ^2.4.7
+  path: ^1.9.1
+  shared_preferences: ^2.5.6
+  google_fonts: ^9.0.0
+  flutter_svg: ^2.6.0
+  vibration: ^3.3.0
+  intl: ^0.20.3
 
 dev_dependencies:
   flutter_test:
@@ -46,6 +57,7 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.8
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -57,6 +69,18 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+  assets:
+    - assets/levels/
+    - assets/images/branding/
+    - assets/images/backgrounds/
+    - assets/images/containers/
+    - assets/images/objects/travel/
+    - assets/images/objects/kitchen/
+    - assets/images/objects/stationery/
+    - assets/images/ui/
+    - assets/audio/music/
+    - assets/audio/sfx/
+    - assets/fonts/
 
   # To add assets to your application, add an assets section, like this:
   # assets:

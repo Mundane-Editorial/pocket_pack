@@ -12,3 +12,15 @@ Start with the [paper protocol](PLAYTEST.md). For Android, test a low-memory sma
 | Kill after placement, migrate old save and simulate write failure | Last durable state recoverable and balance consistent |
 | Repeat daily seed, cross midnight, replay earned callback | Stable puzzle per date and no duplicate payout |
 | Decline ads, lose network, mute and relaunch | Play continues and preferences persist |
+
+## P2 physical Android smoke test
+
+1. Select the authorized phone with `flutter devices`. Run `flutter run -d DEVICE_ID` with the default entry point.
+2. On first install, confirm the 100-coin balance and Weekend Getaway title. Toggle the sound preference.
+3. Open the suitcase. Check for six rows, six columns and crosses in the upper two rightmost cells. Return with Android Back.
+4. Relaunch. Verify the selected preference persists and that the balance is unchanged. Restore the original preference.
+5. Record device, Android version, build mode and any exceptions. This checks rendering and local bootstrap only.
+
+### P2 result · 18 December 2026
+
+Passed on CPH2381, Android 14, ARM64 debug build with Flutter 3.50.3 and JDK 17. Verified the 100-coin home screen, navigation to the rendered 6×6 board, both upper-right blocked cells, return navigation, and the muted setting across a cold restart. Restored sound afterward. The device build used `flutter build apk --debug --target-platform android-arm64 --no-pub`.

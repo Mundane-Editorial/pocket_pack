@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "travel_001",
+  "title": "Weekend Getaway",
+  "chapter": "travel",
+  "board": {"rows": 6, "columns": 6, "blockedCells": [[0,5],[1,5]]}
+}

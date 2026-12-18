@@ -9,3 +9,8 @@
 
 - Added a standalone Flutter preview with onboarding, suitcase interactions, chapter progression, daily and reward previews, shop, settings and recovery dialogs.
 - Added widget coverage at 320×568, 390×844 and 430×932 logical pixels.
+
+### P2 · Android foundation
+
+- Replaced the counter app with a Riverpod and GoRouter shell, persisted sound preference, offline profile and Flame suitcase preview.
+- Added versioned SQLite setup, board asset parsing, service interfaces, migration and navigation tests, and Android CI pinned to Flutter 3.50.3.

@@ -1,6 +1,6 @@
 # Pocket Pack · Sort & Fit
 
-An offline, portrait Android puzzle about fitting everyday objects into small spaces. Working title only. The default entry point is still the starter project.
+An offline, portrait Android puzzle about fitting everyday objects into small spaces. Working title only. The default app opens the P2 foundation. Use **Open suitcase** to inspect the 6×6 Flame board. Interactive placement is planned for P3.
 
 ## P1 interactive prototype
 
@@ -20,7 +20,7 @@ Start with [market findings and name screen](docs/RESEARCH.md), [game design](do
 
 ## Development
 
-Install Flutter with its bundled Dart SDK and Android SDK. From the project root, run the following with an Android emulator running or a USB debugging device connected.
+Install Flutter with its bundled Dart SDK, the Android SDK and a full JDK 17. Set `JAVA_HOME` to the JDK directory and check `"$JAVA_HOME/bin/javac" -version` before building. From the project root, run the following with an Android emulator running or a USB debugging device connected.
 
 ```sh
 flutter doctor -v
@@ -31,4 +31,4 @@ flutter devices
 flutter run
 ```
 
-The default run command targets the scaffold. Production features remain planned.
+Use Flutter 3.50.3 and the committed dependency lockfile for parity with CI. Run `flutter build apk --debug` for the Android debug package. The application ID remains provisional.
